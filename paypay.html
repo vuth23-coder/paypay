@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>PayPay | Login</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+.container {
+    max-width: 380px;
+    margin: auto;
+    padding: 40px 24px;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo img {
+    width: 120px;
+}
+
+h1 {
+    text-align: center;
+    margin: 10px 0 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+label {
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin-top: 6px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: none;
+    background: #f2f2f2;
+    font-size: 16px;
+}
+
+.forgot {
+    text-align: right;
+    color: #1E88E5;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    background: #1E88E5;
+    color: white;
+    border: none;
+    border-radius: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.or {
+    text-align: center;
+    margin: 30px 0;
+    color: #888;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social div {
+    width: 48px;
+    height: 48px;
+    background: #f2f2f2;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="logo">
+        <img src="paypay_logo.png" alt="PayPay">
+    </div>
+
+    <h1>PayPay</h1>
+    <div class="subtitle">Future Forward Tech</div>
+
+    <label>Số điện thoại / Email</label>
+<input type="text" id="email" placeholder="user@example.com">
+
+    <label>Mật khẩu</label>
+    <input type="password" placeholder="••••••••">
+
+    <div class="forgot">Quên mật khẩu?</div>
+
+    <button onclick="login()">ĐĂNG NHẬP</button>
+
+    <div class="or">Hoặc đăng nhập bằng</div>
+
+    <<div class="social">
+    <div onclick="loginFacebook()">f</div>
+    <div onclick="loginGoogle()">G</div>
+    <div></div>
+</div>
+<script>
+function login() {
+    alert("Đăng nhập thành công (PayPay demo)");
+}
+
+function loginFacebook() {
+    document.getElementById("email").value = "facebook_user@gmail.com";
+    alert("Đã chọn đăng nhập bằng Facebook (demo)");
+}
+
+function loginGoogle() {
+    document.getElementById("email").value = "google_user@gmail.com";
+    alert("Đã chọn đăng nhập bằng Google (demo)");
+}
+</script>
+
+
+</body>
+</html>
